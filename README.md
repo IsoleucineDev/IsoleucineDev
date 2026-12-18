@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Ileana Tapia Castillo · EVA-01 banner"/>
+<img src="./assets/banner.svg" width="100%" alt="Ileana Tapia Castillo · Computer Technologies Engineering"/>
 
 <br>
 
@@ -12,35 +12,25 @@
 
 <img src="./assets/divider.svg" width="100%"/>
 
-## `> PILOT_DATA.exe`
+## `> ABOUT`
 
-```python
-class Ileana(Pilot):
-    unit      = "EVA-01"
-    status    = "ONLINE"
-    sync_rate = "400%"
+**Ileana Tapia Castillo** · Computer Technologies Engineering student at Tecnológico de Monterrey, Campus Toluca (4th semester).
 
-    campus = "Tecnológico de Monterrey · Toluca · 4th Semester"
-    major  = "Computer Technologies Engineering"
+**Focus areas**
+- Full-stack development
+- Biomedical software
+- IoT
+- AI pipelines
+- Networks and cybersecurity
 
-    focus = [
-        "full-stack development",
-        "biomedical software",
-        "IoT",
-        "AI pipelines",
-        "networks & cybersecurity",
-    ]
-
-    open_to = [
-        "engineering internships",
-        "hackathons",
-        "high-impact software development",
-    ]
-```
+**Open to**
+- Engineering internships
+- Hackathons
+- High-impact software development
 
 <img src="./assets/divider.svg" width="100%"/>
 
-## `> WEAPONS_ARSENAL.sys`
+## `> TECHNICAL SKILLS`
 
 <div align="center">
 
@@ -77,19 +67,20 @@ class Ileana(Pilot):
 
 <img src="./assets/divider.svg" width="100%"/>
 
-## `> TROPHY_ROOM.dat`
+## `> AWARDS`
 
-| | Project | Event | What I did |
-|:-:|---------|-------|------------|
+| | Project | Event | Contribution |
+|:-:|---------|-------|--------------|
+| 🏅 | **ACS-Reload** | Expo Ingenierías DE2026 · Tec Toluca · Dec 8, 2026 | Digital prototype · Nuclear reactor fuel-loading optimization |
 | 🥇 | **UrbanMind X** | Expo Ingenierías FJ2026 · Tec Toluca · Jun 2026 | Digital prototype · **Python backend** |
-| 🥉 | **Mesh Cure** | Hack Nation 2026 · Tec Toluca (regional) | Solution built with a **Small AI** · React Native + React JS |
+| 🥉 | **Mesh Care** | Hack Nation 2026 · Tec Toluca (regional) | Solution built with a **Small AI** · React Native + React JS |
 | 🥉 | **Parallel programming** | Expo Ingenierías 2025 · Tec Toluca | Digital prototype with precedence graphs |
 | 🥉 | **Una Pantera en el Cielo** | 2025 | Rockets |
 | 🥉 | **Minisumo Autónomo** | OLCyT 2024 | Autonomous mini-sumo robot |
 
 <img src="./assets/divider.svg" width="100%"/>
 
-## `> MISSION_LOG.txt`
+## `> EXPERIENCE & CERTIFICATIONS`
 
 **💼 Experience**
 - **Freelance Frontend Developer · IsoleucineDev:** animated portfolios, landing pages, custom interfaces, audio and video integrations.
@@ -101,10 +92,10 @@ class Ileana(Pilot):
 
 <img src="./assets/divider.svg" width="100%"/>
 
-## `> CONTRIBUTION_SNAKE.gif`
+## `> GITHUB ACTIVITY`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/IsoleucineDev/IsoleucineDev/output/github-snake-dark.svg" width="100%" alt="contribution snake"/>
+<img src="https://raw.githubusercontent.com/IsoleucineDev/IsoleucineDev/output/github-snake-dark.svg" width="100%" alt="GitHub contribution graph"/>
 
 </div>
